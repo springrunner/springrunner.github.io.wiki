@@ -1,0 +1,33 @@
+* 원문링크: link:https://spring.io/blog/2019/09/03/this-week-in-spring-september-3-2019[This Week in Spring: September 3, 2019]
+
+[NOTE]
+====
+'This week in spring'을 '주간 스프링'으로 번역했습니다.
+====
+
+안녕! 스프링 팬 여러분! (주: 스프링러너 팬들도 반갑습니다!)
+주간 스프링을 찾아와주셔서 영광입니다. 우리는 최근에 미국 샌프란시스코에 있는 롱(long)의 집에서 노동절을 축하하는 자리를 가졌습니다. 가족친지들과 즐거운 시간을 보내며 더 즐거울 수 있을까 싶지만, 어느새 화요일이 되었습니다. 화요일은 어떤 의미를 가지고 있을까요? 바로! 주간 스프링이 찾아오는 날이죠.
+어느새 9월이 되었고, 올해도 몇 달 남지 않았습니다. 항상 그렇지만, 내년 여정에서 가장 기대하고 있는 것 중에 하나가 link:http://springoneplatform.io/[스프링원 플랫폼 쇼(SpringOne Platform show)] 입니다. 올해도 마찬가지로, 텍사스 주 오스틴에서 친구들과 쇼가 열리기를 간절하게 기다리고 있습니다. 여러분도 오실거죠? link:https://twitter.com/Starbuxman[나(Josh Long)]에 대해서 알아보세요.
+
+* 지난 주 부티플 팟캐스트(Bootiful Podcast)는 link:https://spring.io/blog/2019/08/30/a-bootiful-podcast-spring-cloud-data-flow-legend-ilayaperumal-gopinathan['스프링 클라우드 데이터 플로우 레전드 (Spring Cloud Data Flow legend) Ilayaperumal Gopinathan'] 와 인터뷰 했습니다.
+* link:https://dzone.com/articles/contracts-for-microservices-with-openapi-and-sprin['Contracts for Microservices With OpenAPI and Spring Cloud Contract']에 관한 글이 link:https://dzone.com/microservices-news-tutorials-tools[DZone Microservices] 에 기재됐습니다.
+** 함께 보면 좋은 링크
+*** link:https://www.youtube.com/watch?v=7F27S81enVo[스프링캠프 2018 [TrackB Session1] : Consumer Driven Contract 기법을 활용한 마이크로서비스 API의 진화]
+*** link:https://blog.kingbbode.com/posts/cdc-srping-cloud-contract[스프링캠프 2018-Consumer Driven Contract - Kingbbdode]
+*** link:https://spring.io/projects/spring-cloud-contract[Spring Cloud Contract]
+
+* link:https://www.youtube.com/watch?v=Nfk4782Da0E[Spring Data Neo4j RX] 살펴보기
+* link:https://dzone.com/articles/a-guide-to-spring-framework-annotations['스프링 프레임워크 애노테이션 가이드(A Guide to Spring Framework’s Annotations)'] 에 관한 글이 link:https://dzone.com/java-jdk-development-tutorials-tools-news[DZone Java] 에 기재됐습니다.
+* link:https://dzone.com/articles/autowiring-in-spring['스프링의 오토와이어링(autowiring)']의 개념에 대한 소개를 흥미롭게 봤습니다.
+* 알리바바 클라우드에 서비스되고 있는 Netifi에서 link:https://twitter.com/netifi_inc/status/1166770007260499970[RSocket], 조만간 스프링 사용자들도 사용가능한,도 흥미로웠습니다.
+* link:https://spring.io/projects/spring-cloud-gateway['스프링 클라우드 게이트웨이(Spring Clound Gateway)] 로 link:https://developer.okta.com/blog/2019/08/28/reactive-microservices-spring-cloud-gateway[구현한 시큐어 리액티브 마이크로서비스(Secure Reactive Microservice)]에 대한 이야기도 정말 좋습니다.
+* DZone Java 에 link:https://dzone.com/users/1016019/Emmanouil_Gkatziouras.html[Emmanouil Gkatziouras] 가 기재한 link:https://dzone.com/articles/add-custom-functionality-to-a-spring-data-reposito[Spring Data Repository에서 사용자 정의 함수(Function) 추가하는 이야기]도 흥미롭습니다.
+* link:https://projects.spring.io/spring-statemachine/[스프링 Statemachine] 은 아니지만 스프링 부트로 구현한 link:https://dzone.com/articles/a-simple-state-machine-for-spring-boot-projects[스테이트 머신(state-machine)] 이야기도 흥미롭습니다. 이 포스팅은 흥미롭지만, 필요한 작업을 '스프링 Statemachine'으로 수행할 수 없다는 의견에는 전적으로 동의하기는 어렵습니다. 어쨌든, 흥미롭게 읽었습니다.
+* link:https://dev.to/jdubois[Julien Dubois] 가 R2DBC 를 이용하여 link:https://dev.to/azure/building-a-fully-reactive-and-scalable-spring-application-with-r2dbc-and-a-serverless-database-1jke[리액티브한 애플리케이션을 만드는 이야기]도 흥미롭습니다.
+
+[NOTE]
+====
+조쉬 롱은 흥이 많군요!!
+
+다음 주에도 찾아뵙겠습니다.
+====
