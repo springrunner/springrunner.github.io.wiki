@@ -1,7 +1,7 @@
 == 스프링러너(SpringRunner)
 
 * home: https://springrunner.io
-* e-mail: email:[springrunner.kr@gmail.com]
+* e-mail: springrunner.kr@gmail.com
 * Twitter: link:https://twitter.com/spring__runner[@spring__runner]
 * Facebook: https://www.facebook.com/springrunner.kr/
 
