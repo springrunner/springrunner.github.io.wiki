@@ -1,3 +1,5 @@
 안녕하세요, 스프링러너입니다.
 
 이 위키는 스프링러너에서 제공하는 다양한 정보를 제공할 예정입니다.
+
+* link:https://github.com/springrunner/springrunner.github.io/wiki/주간-스프링세상[주간 스프링 세상(This weekly )]
