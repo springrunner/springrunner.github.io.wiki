@@ -1,0 +1,1 @@
+link:https://spring.io/blog[] 를 통해서 매주 제공되는 'This Week in Spring' 소식을 전달드립니다.
