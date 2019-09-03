@@ -5,8 +5,9 @@
 * Twitter: @spring__runner
 * Facebook: https://www.facebook.com/springrunner.kr/
 
-****
+[QUOTE]
+====
 '스프링러너'는 스프링 기반 애플리케이션을 개발하는데 필요한 지식과 경험을 쌓을 수 있도록 돕는 '오프라인 트레이닝' 팀입니다. 
 
 '가이드러너(GuideRunner)'가 스프링 세계를 함께 달립니다.
-****
+====
