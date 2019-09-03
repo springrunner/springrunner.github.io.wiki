@@ -1,10 +1,5 @@
 * 원문링크: link:https://spring.io/blog/2019/09/03/this-week-in-spring-september-3-2019[This Week in Spring: September 3, 2019]
 
-[NOTE]
-====
-'This week in spring'을 '주간 스프링'으로 번역했습니다.
-====
-
 안녕! 스프링 팬 여러분! (주: 스프링러너 팬들도 반갑습니다!)
 주간 스프링을 찾아와주셔서 영광입니다. 우리는 최근에 미국 샌프란시스코에 있는 롱(long)의 집에서 노동절을 축하하는 자리를 가졌습니다. 가족친지들과 즐거운 시간을 보내며 더 즐거울 수 있을까 싶지만, 어느새 화요일이 되었습니다. 화요일은 어떤 의미를 가지고 있을까요? 바로! 주간 스프링이 찾아오는 날이죠.
 어느새 9월이 되었고, 올해도 몇 달 남지 않았습니다. 항상 그렇지만, 내년 여정에서 가장 기대하고 있는 것 중에 하나가 link:http://springoneplatform.io/[스프링원 플랫폼 쇼(SpringOne Platform show)] 입니다. 올해도 마찬가지로, 텍사스 주 오스틴에서 친구들과 쇼가 열리기를 간절하게 기다리고 있습니다. 여러분도 오실거죠? link:https://twitter.com/Starbuxman[나(Josh Long)]에 대해서 알아보세요.
