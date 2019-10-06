@@ -7,4 +7,5 @@ link:https://spring.io/blog[] 를 통해서 매주 제공되는 'This Week in Sp
 
 == 주간 스프링세상
 
+* link:https://github.com/springrunner/springrunner.github.io/wiki/주간-스프링:-2019-10-01[주간 스프링: 2019-10-01]
 * link:https://github.com/springrunner/springrunner.github.io/wiki/주간-스프링:-2019-09-03[주간 스프링: 2019-09-03]
